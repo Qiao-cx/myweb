@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        /* 合并 style.css 内容（当前为空） */
+        body {
+            min-height: 100vh;
+            margin: 0;
+            background: linear-gradient(120deg,#e0eafc 0%, #cfdef3 100%);
+            font-family: 'Segoe UI', 'Microsoft YaHei', Arial, sans-serif;
+        }
+        .disclaimer-card {
+            background: rgba(255,255,255,0.98);
+            border-radius: 18px;
+            box-shadow: 0 8px 32px rgba(56,178,172,0.12), 0 2px 12px rgba(0,0,0,0.08);
+            max-width: 420px;
+            margin: 80px auto 0 auto;
+            padding: 38px 32px 30px 32px;
+            animation: fadeIn 1s;
+        }
+        .disclaimer-card h1 {
+            text-align: center;
+            font-size: 2.2rem;
+            color: #319795;
+            margin-bottom: 22px;
+            letter-spacing: 2px;
+            font-weight: 700;
+            text-shadow: 0 2px 8px #b2f5ea44;
+        }
+        .disclaimer-card p {
+            font-size: 1.12rem;
+            color: #4a5568;
+            margin: 14px 0;
+            text-align: left;
+        }
+        #agreeBtn {
+            display: block;
+            width: 100%;
+            background: linear-gradient(90deg,#38b2ac,#4299e1);
+            color: #fff;
+            border: none;
+            border-radius: 10px;
+            font-size: 1.18rem;
+            padding: 14px 0;
+            margin-top: 32px;
+            cursor: pointer;
+            box-shadow: 0 2px 12px rgba(56,178,172,0.12);
+            transition: background 0.2s, transform 0.2s;
+        }
+        #agreeBtn:hover {
+            background: linear-gradient(90deg,#4299e1,#38b2ac);
+            transform: translateY(-2px) scale(1.03);
+        }
+        #articleBox {
+            animation: fadeIn 1.2s;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        @media (max-width: 600px) {
+            .disclaimer-card, #articleBox > div {
+                max-width: 98vw;
+                padding: 18px 6vw 18px 6vw;
+            }
+            #articleBox h1 {
+                font-size: 1.3rem;
+            }
+        }
+        #articleBox > div {
+            background: rgba(255,255,255,0.98);
+            border-radius: 18px;
+            box-shadow: 0 8px 32px rgba(66,153,225,0.10), 0 2px 12px rgba(0,0,0,0.08);
+            padding: 38px 32px 30px 32px;
+            margin-bottom: 40px;
+        }
+        #articleBox h1 {
+            text-align: center;
+            margin-top: 48px;
+            font-size: 2rem;
+            color: #4299e1;
+            font-weight: 700;
+            text-shadow: 0 2px 8px #90cdf444;
+        }
+        #articleBox h2 {
+            color: #319795;
+            margin-top: 28px;
+            font-size: 1.18rem;
+        }
+        #articleBox p {
+            color: #2d3748;
+            font-size: 1.08rem;
+            margin: 12px 0;
+        }
+    </style>
+</head>
+<body>
+    <div class="disclaimer-card" id="disclaimerBox">
+        <h1>免责声明</h1>
+        <p>1. 以下内容可以转发，但不得恶意更改，否则将面临法律追究。</p>
+        <p>2. 以下内容纯属个人瞎编，不带有任何立场或贬低倾向。</p>
+        <button id="agreeBtn">同意并继续阅读</button>
+    </div>
+    <div id="articleBox" style="display:none;">
+        <h1 style="text-align:center;margin-top:40px;">某米，为什么会变成现在这样？</h1>
+        <div style="font-size:16px;line-height:1.8;margin:30px auto 0 auto;max-width:800px;background:#fff;border-radius:12px;box-shadow:0 2px 12px rgba(0,0,0,0.08);padding:32px 28px 24px 28px;">
+            <h2>1、引言</h2>
+            <p>以前也用过这个品牌的手机，确实可以，所以其实我对这个品牌的印象还是不错的。后面呢出了各种各样的事其实我也没想啥，毕竟跟我也没啥关系他割他的韭菜我勒紧我的钱包，但最近没事喜欢乱想，就稍作评论一下，纯属瞎编啊。</p>
+            <h2>2、野心</h2>
+            <p>你雷哥呢，老老实实做手机，肯定能做的很好，但是他有更大的野心。这个嘛也是正常，说的好听是让什么每个人都能体验到高科技，实际呢，资本家永远都只有一个目的。当然在这里他还有另外一个目的稍后会提到。先说他让每个人都体验到高科技，我举个例子，前两天我买个吹风机，就普普通通的，搜索，结果显示，“某米精选”各种各种，吹风机也是高科技了都？这还只是个例，导致现在我一看见这个企业的logo就烦。这也不得不说到雷哥的另外一个目的(野心)了.</p>
+            <p>这才是他的野心吧我乱猜的也是，就是让某米的产品，某米的科技走进人们的生活，渗透你们的日常，他这个级别的人了别说他普通人都知道高科技是未来趋势，那么有多科技呢，你可以站在秦始皇的角度想想他会不会想到两千多年后有WiFi，而且现在我们处在一个信息爆炸的时代。生产迭代更快。那么他的野心是什么，未来科技肯定是要走进生活的，他已经开始提前布局，相信各位身边肯定也有这样的人，就是我的东西必须都是他家的，都是要配套的，虽然现在这种人还少，但是肯定有，那么，你雷哥的目的就达到了。他想打造一个，我不知道怎么说，反正就是给普通人一个思维刻板吧，未来的科技，是我家的产品，只要普通人谈到科技,就会想到”某米”。不过，玩砸了。</p>
+            <h2>3、失败原因</h2>
+            <p>有三点吧我觉得，第一点、涉及的领域太多，这就会导致，如果你的产品确实好那么普通人都能接受你也就达到你的野心了，但，你只要有一个领域出了事，就到导致你所有的领域，不能说瘫痪死亡这么严重，至少会导致普通人对你的这个好感度降低，那么就会影响你的销售额。况且你把产品提前包装的特别完美给了大家一个很高的阈值。第二点呢，你吃到短视频的红利了，比如各大平台了，那你稍有不慎也会被其反噬，这样的例子数不胜数不论是资本企业还是普通人。这里就不一一举例了。老雷呢，这个人设打造的还是这个舆论啊都非常好非常有利，但你说00后也不是傻子对吧（现在网络大多数为00后所以才如此说），你老这么整都给大家干脱敏了并且逐步的不信任你最后看清你，导致最终的结局，一句话就是被互联网反噬了，要知道一个人的风评由好→坏easy，由坏→好，very difficult。。。除非说有什么误会或者是做出什么央视报道的舍生取义的大事了，网友可以转变态度，不然，就等着雷哥那边专业的团队给解决方案吧，不过一定要聘请00后的人才而且要思维活跃总之就是人才吧，帮你转变这个舆论。比如我（狗头保护）第三点就是标题假大空，另外又加一行小字在下面，咋就不理解你，老雷啊，谁给你出的这损招这边建议别开除了，直接问候祖宗18代吧</p>
+            <h2>4、结语</h2>
+            <p>最后，为什么没发到网上呢，a.不想蹭热度一样，毕竟我也不吃互联网这口饭 2，胆子小害怕人看见给我开盒了，不过我这天地之蜉蝣，沧海之一粟的应该不至于。而且呢我可能说的不对，还请大家海涵，如果碰巧说中了，相信很多大佬也都早就想到了，令诸位齿冷</p>
+            <p>以上纯属个人乱扯乱说，发在朋友圈就分享一下，如触及某些米粉脆弱的心灵感到深深地抱歉，友情提示，我也只是评论，大家也别过早站队，后续的事我们还得看后续的，毕竟互联网大家也是知道的。</p>
+        </div>
+    </div>
+    <script>
+        document.getElementById('agreeBtn').onclick = function() {
+            document.getElementById('disclaimerBox').style.display = 'none';
+            document.getElementById('articleBox').style.display = 'block';
+            window.scrollTo({top:0,behavior:'smooth'});
+        }
+    </script>
+</body>
+</html>
